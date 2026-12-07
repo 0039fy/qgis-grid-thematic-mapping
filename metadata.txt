@@ -1,0 +1,23 @@
+[general]
+name=Grid and Thematic Mapping
+name[zh]=网格与专题制图
+description=Create and analyze grids, and preview thematic styles for vector layers.
+description[zh]=创建和分析网格，为点、线、面设置专题样式并预览地图。
+version=2.4.0
+qgisMinimumVersion=3.40
+qgisMaximumVersion=4.99
+author=Codex
+email=
+about=Create aligned occupied grids with point counts and optional point-to-grid IDs, or generate full grids across an extent. Compare one or two indicators and preview shared classes across two point layers. Includes shortcuts for native QGIS grid and raster tools. Requires QGIS Processing and the bundled GDAL provider for rasterization. No additional Python packages are required.
+about[zh]=生成可对齐的有效网格和点数，可选输出带网格编号的点图层，也可按范围生成完整网格。支持单指标、双指标专题，以及两份点图层共用分级规则的叠加预览。可调用 QGIS 的网格和像元栅格分析工具。需要启用 QGIS 自带的 Processing，矢量栅格化依赖其 GDAL 提供者。无需另外安装 Python 软件包。
+homepage=https://github.com/0039fy/qgis-grid-thematic-mapping#readme
+repository=https://github.com/0039fy/qgis-grid-thematic-mapping
+tracker=https://github.com/0039fy/qgis-grid-thematic-mapping/issues
+license=GPL-2.0-or-later
+tags=grid,point aggregation,thematic mapping,symbology,raster
+tags[zh]=网格,点聚合,专题制图,符号系统,栅格
+changelog=2.4.0: English and Simplified Chinese interfaces, Processing tools, and documentation.
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
